@@ -6,7 +6,6 @@ venv/
 data/raw/*.csv
 .DS_Store
 .ipynb_checkpoints/
-notebooks/data_exploration.ipynb
 forecast_env/
 outputs/
 .vscode/
